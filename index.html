@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حقيبة يد نسائية أنيقة | 2500 دج</title>
+  <style>
+    :root {
+      --bg: #f7f5f2;
+      --card: #ffffff;
+      --ink: #1b1d1c;
+      --muted: #666c69;
+      --accent: #2f5d50;
+      --accent-2: #c9a86a;
+      --border: #e5e1da;
+      --ok: #1f7a4c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 20px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 0 22px; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 800; font-size: 1.25rem; color: var(--accent); }
+    .badge {
+      background: #e9f2ee; color: var(--accent); padding: 6px 12px;
+      border-radius: 999px; font-size: 0.85rem; font-weight: 600;
+    }
+    .grid {
+      display: grid; grid-template-columns: 1fr 1.1fr; gap: 28px; margin-top: 24px;
+    }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.04);
+    }
+    .product-img {
+      width: 100%; aspect-ratio: 4/5; object-fit: cover;
+      border-radius: 14px; background: #ece8e1; display: block;
+    }
+    .price-row { display: flex; align-items: baseline; gap: 12px; margin: 12px 0; }
+    .price { font-size: 2rem; font-weight: 800; color: var(--accent); }
+    .old-price { text-decoration: line-through; color: var(--muted); }
+    .features { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 8px; }
+    .features li::before { content: "✓ "; color: var(--ok); font-weight: bold; }
+
+    h2 { margin: 0 0 14px; font-size: 1.25rem; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 560px) { .row { grid-template-columns: 1fr; } }
+    .field { margin-bottom: 12px; }
+    label { display: block; font-size: 0.9rem; font-weight: 600; margin-bottom: 5px; }
+    input, select {
+      width: 100%; padding: 11px 12px; border: 1px solid var(--border);
+      border-radius: 10px; font-size: 0.95rem; background: #fff; color: var(--ink);
+    }
+    .delivery-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .radio-box {
+      border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+      display: flex; align-items: center; gap: 8px; cursor: pointer;
+    }
+    .radio-box input { width: auto; margin: 0; }
+
+    .summary {
+      background: var(--bg); border-radius: 12px; padding: 14px; margin: 14px 0;
+      display: grid; gap: 6px; font-size: 0.95rem;
+    }
+    .summary .line { display: flex; justify-content: space-between; }
+    .summary .total {
+      border-top: 1px dashed #cfc9be; padding-top: 8px; margin-top: 4px;
+      font-weight: 800; font-size: 1.1rem; color: var(--accent);
+    }
+    .btn {
+      width: 100%; padding: 14px; border: 0; border-radius: 12px;
+      background: var(--accent); color: #fff; font-size: 1.05rem; font-weight: 700;
+      cursor: pointer; transition: opacity .2s;
+    }
+    .btn:hover { opacity: .93; }
+    .msg {
+      margin-top: 12px; padding: 12px 14px; border-radius: 12px;
+      background: #e9f6ef; color: var(--ok); font-weight: 600; display: none;
+    }
+    .hint { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">متجر الأناقة DZ</div>
+      <div class="badge">توصيل 58 ولاية • الدفع عند الاستلام</div>
+    </header>
+
+    <div class="grid">
+      <!-- بطاقة المنتج -->
+      <section class="card">
+        <img src="product.jpg" alt="حقيبة يد نسائية" class="product-img" onerror="this.src='https://via.placeholder.com/600x750?text=Bag+2500+DA'" />
+        <div class="price-row">
+          <span class="price">2500 دج</span>
+          <span class="old-price">3400 دج</span>
+        </div>
+        <h1 style="margin:0 0 8px; font-size:1.35rem;">حقيبة يد نسائية مبطنة بتفاصيل معدنية</h1>
+        <p style="margin:0; color:var(--muted);">
+          تصميم عصري أنيق مناسب للخرجات اليومية والمناسبات، خامة لامعة سهلة التنظيف مع مقبض علوي مريح.
+        </p>
+        <ul class="features">
+          <li>السعر: 2500 دج فقط</li>
+          <li>توصيل إلى جميع ولايات الوطن وبلدياتها</li>
+          <li>إمكانية الاستلام من المكتب (Stop Desk) أو للمنزل</li>
+          <li>الدفع نقداً عند الاستلام بعد المعاينة</li>
+        </ul>
+      </section>
+
+      <!-- نموذج الطلب -->
+      <section class="card">
+        <h2>أطلب الآن (الدفع عند الاستلام)</h2>
+        <form id="orderForm">
+          <div class="row">
+            <div class="field">
+              <label for="fullname">الاسم واللقب *</label>
+              <input id="fullname" required placeholder="مثال: أمينة بن علي" />
+            </div>
+            <div class="field">
+              <label for="phone">رقم الهاتف *</label>
+              <input id="phone" required type="tel" pattern="^(05|06|07)[0-9]{8}$" placeholder="05 / 06 / 07..." />
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="wilaya">الولاية *</label>
+              <select id="wilaya" required>
+                <option value="">اختر الولاية...</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="commune">البلدية *</label>
+              <select id="commune" required disabled>
+                <option value="">اختر البلدية...</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>طريقة التوصيل *</label>
+            <div class="delivery-toggle">
+              <label class="radio-box">
+                <input type="radio" name="deliveryType" value="desk" checked />
+                <span>إلى المكتب (Stop Desk)</span>
+              </label>
+              <label class="radio-box">
+                <input type="radio" name="deliveryType" value="home" />
+                <span>توصيل للمنزل</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="address">العنوان / ملاحظة إضافية</label>
+            <input id="address" placeholder="الحي، أقرب معلم، أو اللون المطلوب..." />
+          </div>
+
+          <div class="field">
+            <label for="qty">الكمية</label>
+            <select id="qty">
+              <option value="1" selected>1 حقيبة</option>
+              <option value="2">2 حقائب</option>
+              <option value="3">3 حقائب</option>
+            </select>
+          </div>
+
+          <div class="summary">
+            <div class="line"><span>سعر المنتجات:</span><span id="itemsTotal">2500 دج</span></div>
+            <div class="line"><span>سعر التوصيل:</span><span id="shippingCost">0 دج</span></div>
+            <div class="line total"><span>المجموع الكلي:</span><span id="grandTotal">2500 دج</span></div>
+          </div>
+
+          <button type="submit" class="btn">تأكيد الطلب</button>
+          <div class="hint">سيتم الاتصال بك هاتفياً لتأكيد الطلب قبل الإرسال.</div>
+          <div class="msg" id="successMsg"></div>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const UNIT_PRICE = 2500;
+
+    // قائمة الولايات الـ 58 مع أسعار توصيل تقديرية (عدّلها حسب شركة التوصيل لديك)
+    const WILAYAS = [
+      ["01","أدرار",900,1400],["02","الشلف",550,800],["03","الأغواط",750,1100],["04","أم البواقي",550,800],
+      ["05","باتنة",550,800],["06","بجاية",550,800],["07","بسكرة",650,950],["08","بشار",850,1300],
+      ["09","البليدة",450,700],["10","البويرة",500,750],["11","تمنراست",1100,1600],["12","تبسة",600,900],
+      ["13","تلمسان",600,900],["14","تيارت",600,850],["15","تيزي وزو",500,750],["16","الجزائر",400,600],
+      ["17","الجلفة",700,1050],["18","جيجل",550,800],["19","سطيف",500,750],["20","سعيدة",650,950],
+      ["21","سكيكدة",550,800],["22","سيدي بلعباس",600,900],["23","عنابة",550,800],["24","قالمة",550,800],
+      ["25","قسنطينة",450,700],["26","المدية",500,750],["27","مستغانم",550,850],["28","المسيلة",600,850],
+      ["29","معسكر",600,850],["30","ورقلة",750,1150],["31","وهران",450,700],["32","البيض",800,1200],
+      ["33","إليزي",1100,1650],["34","برج بوعريريج",500,750],["35","بومرداس",450,700],["36","الطارف",600,850],
+      ["37","تندوف",1050,1550],["38","تيسمسيلت",600,850],["39","الوادي",750,1150],["40","خنشلة",600,850],
+      ["41","سوق أهراس",600,850],["42","تيبازة",450,700],["43","ميلة",500,750],["44","عين الدفلى",550,800],
+      ["45","النعامة",850,1250],["46","عين تموشنت",600,850],["47","غرداية",750,1150],["48","غليزان",550,850],
+      ["49","تيميمون",1000,1500],["50","برج باجي مختار",1200,1750],["51","أولاد جلال",700,1050],["52","بني عباس",950,1450],
+      ["53","إن صالح",1100,1600],["54","إن قزام",1200,1750],["55","تقرت",800,1200],["56","جانت",1150,1700],
+      ["57","المغير",750,1150],["58","المنيعة",850,1300]
+    ];
+
+    // أمثلة بلديات (يمكنك ربط ملف JSON كامل لـ 1541 بلدية)
+    const COMMUNES_SAMPLE = {
+      "25": ["قسنطينة", "الخروب", "علي منجلي", "حامة بوزيان", "عين سمارة", "ديدوش مراد", "زيغود يوسف"],
+      "16": ["الجزائر الوسطى", "باب الواد", "الحراش", "بئر مراد رايس", "الدرارية", "الشراقة", "رويبة"],
+      "31": ["وهران", "بئر الجير", "السانيا", "عين الترك", "أرزيو"]
+    };
+
+    const wilayaEl = document.getElementById("wilaya");
+    const communeEl = document.getElementById("commune");
+    const qtyEl = document.getElementById("qty");
+    const itemsTotalEl = document.getElementById("itemsTotal");
+    const shippingCostEl = document.getElementById("shippingCost");
+    const grandTotalEl = document.getElementById("grandTotal");
+    const form = document.getElementById("orderForm");
+    const msgEl = document.getElementById("successMsg");
+
+    WILAYAS.forEach(([code, name, desk, home]) => {
+      const opt = document.createElement("option");
+      opt.value = code;
+      opt.textContent = `${code} - ${name}`;
+      opt.dataset.desk = desk;
+      opt.dataset.home = home;
+      wilayaEl.appendChild(opt);
+    });
+
+    function updateSummary() {
+      const qty = Number(qtyEl.value || 1);
+      const itemsTotal = qty * UNIT_PRICE;
+      const selected = wilayaEl.options[wilayaEl.selectedIndex];
+      const deliveryType = document.querySelector('input[name="deliveryType"]:checked').value;
+
+      let shipping = 0;
+      if (selected && selected.value) {
+        shipping = Number(selected.dataset[deliveryType] || 0);
+      }
+
+      itemsTotalEl.textContent = `${itemsTotal} دج`;
+      shippingCostEl.textContent = `${shipping} دج`;
+      grandTotalEl.textContent = `${itemsTotal + shipping} دج`;
+    }
+
+    wilayaEl.addEventListener("change", () => {
+      const code = wilayaEl.value;
+      communeEl.innerHTML = '<option value="">اختر البلدية...</option>';
+      if (!code) {
+        communeEl.disabled = true;
+        updateSummary();
+        return;
+      }
+      communeEl.disabled = false;
+      const list = COMMUNES_SAMPLE[code] || [wilayaEl.options[wilayaEl.selectedIndex].textContent.split(" - ")[1], "بلدية أخرى"];
+      list.forEach(c => {
+        const o = document.createElement("option");
+        o.value = c;
+        o.textContent = c;
+        communeEl.appendChild(o);
+      });
+      updateSummary();
+    });
+
+    qtyEl.addEventListener("change", updateSummary);
+    document.querySelectorAll('input[name="deliveryType"]').forEach(r => r.addEventListener("change", updateSummary));
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = {
+        name: document.getElementById("fullname").value.trim(),
+        phone: document.getElementById("phone").value.trim(),
+        wilaya: wilayaEl.options[wilayaEl.selectedIndex].textContent,
+        commune: communeEl.value,
+        deliveryType: document.querySelector('input[name="deliveryType"]:checked').value,
+        address: document.getElementById("address").value.trim(),
+        qty: qtyEl.value,
+        total: grandTotalEl.textContent
+      };
+
+      // هنا يمكنك إرسال الطلب إلى Google Sheets / Webhook / Telegram Bot عبر fetch()
+      console.log("طلب جديد:", data);
+
+      msgEl.style.display = "block";
+      msgEl.textContent = `تم تسجيل طلبك بنجاح (${data.total}) إلى ${data.wilaya} - ${data.commune}. سنتصل بك على ${data.phone}.`;
+      form.reset();
+      communeEl.disabled = true;
+      updateSummary();
+    });
+
+    updateSummary();
+  </script>
+</body>
+</html>
